@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "رحومة",
+    "slug": "nurse",
+    "version": "1.12.5",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0B0710",
+    "newArchEnabled": false,
+    "android": {
+      "package": "dev.salehsec.nurse.app",
+      "versionCode": 19,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundColor": "#F5E6EB"
+      },
+      "permissions": [
+        "RECEIVE_BOOT_COMPLETED",
+        "POST_NOTIFICATIONS"
+      ],
+      "allowBackup": false,
+      "version": "1.12.5"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "92abbf7c-817f-42fe-a201-f2cc50a85938"
+      }
+    },
+    "owner": "shifa-nurse",
+    "plugins": [
+      "expo-sharing",
+      "expo-notifications"
+    ]
+  }
+}
